@@ -1,10 +1,10 @@
 # Hi, I’m Vikas Maurya
 
-**Data Analyst · New Delhi, India**
+New Delhi, India &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/vikasmauryaaa/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="18" height="18" align="center" alt=""> Connect on LinkedIn</a>
 
-A booking isn’t always a completed ride. A best-selling product doesn’t always bring in the most revenue. I build dashboards to explore where those numbers diverge and why.
+I’m a BBA graduate in Finance and Marketing looking for entry-level roles as a **Data Analyst**, **Business Analyst**, **Business Intelligence Analyst** or **Data Specialist**.
 
-I’m a Finance and Marketing graduate. Reconciling client accounts at S.K. Khanna & Associates taught me to trace discrepancies back to individual transactions. As a Business Analyst Intern at Saiket Systems, I translated business requirements into reports. Now I start each dashboard with one question — **what decision will someone make with this number?**
+When I reconciled client accounts at S.K. Khanna & Associates, I learned to trace discrepancies back to individual transactions. At Saiket Systems, I turned business requirements into reports. Both experiences shape how I use SQL, Excel and Power BI today. I start with a business question, check what each record represents and build a dashboard around the decision at hand.
 
 ## Two questions I’ve explored
 
@@ -16,10 +16,12 @@ I cleaned and validated **100,000+ ride records** using SQL and Excel. In Power 
 
 I combined **five datasets** in PostgreSQL, linking orders, customers, products, payments and deliveries. I built SQL views, checked for missing values and inconsistent formats, then connected Power BI through DirectQuery to compare order volume and revenue by product.
 
-## My toolkit
+## Technical skills
 
-- **Data preparation** — SQL, PostgreSQL, MySQL, Excel and Power Query
-- **Reporting** — Power BI, DAX, PivotTables and XLOOKUP
-- **Python** — pandas and NumPy
-
-I’m open to **Data Analyst, Business Analyst and Business Intelligence** roles, especially in finance and operations.
+| Area | Skills |
+| --- | --- |
+| **Programming & Databases** | SQL (joins, aggregations, views), Python (NumPy, pandas), MySQL, PostgreSQL |
+| **Tools & Platforms** | Power BI Desktop, Excel, MySQL Workbench, pgAdmin, Visual Studio Code |
+| **Data Analytics & BI** | DAX, Power Query, DirectQuery, data modeling, PivotTables, XLOOKUP, data validation |
+| **Business Analysis** | Requirements gathering, KPI reporting, MIS reporting, trend analysis, process improvement |
+| **Finance & Compliance** | GST reconciliation, account reconciliation, audit documentation, Tally ERP |
